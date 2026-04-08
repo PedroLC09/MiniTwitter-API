@@ -13,6 +13,10 @@ app.use(express.json());
 
 app.get("/health", (req, res) => res.json({ ok: true }));
 
+app.post("/auth/register", (req, res) => res.json({body}))
+
+app.get("/auth/register", (req, res) => res.json({body}));
+
 app.use("/auth", authRoutes);
 app.use("/users", userRoutes);
 
